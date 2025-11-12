@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "ChecklistApp",
+    "name": "TickIt",
     "slug": "ChecklistApp",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -20,10 +20,19 @@
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#ffffff"
       },
-      "edgeToEdgeEnabled": true
+      "edgeToEdgeEnabled": true,
+      "package": "com.vickyboys98765.ChecklistApp"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store"
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "6becd403-bd21-4d65-9a6c-18f37ac78e5a"
+      }
     }
   }
 }
